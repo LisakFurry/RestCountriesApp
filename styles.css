@@ -1,0 +1,117 @@
+body{
+    font-family: Verdana, sans-serif;
+    background: #283344e3;
+}
+
+*{
+    scroll-behavior: smooth;
+}
+
+h1 {
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.search-box{
+    display: flex;
+    justify-content: center;
+}
+
+.search-box input {
+    border-radius: 15px;
+    padding: 6px;
+    border: none;
+    margin-top: 8px;
+    margin-right: 16px;
+    font-size: 24px;
+}
+
+.btn {
+    width: 120px;
+    border-radius: 15px;
+    background: linear-gradient(150deg, #a3a3a3 , #304167 30%, #1a2236 );
+    color: white;
+    border: 1px black solid;
+}
+
+.btn:hover {
+    background: #304167;
+    color: white;
+    cursor: pointer;
+}
+
+h2{
+    font-size: 33px;
+    color: white;
+}
+.countries-container{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 25px;
+    margin-top: 25px;
+}
+.country-card{
+    margin: 10px 0 25px 0;
+    width: 355px;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    border-radius: 10px;
+    padding: 20px;
+    background: #283344A5;
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+}
+.country-card:hover{
+    transition: 0.1s;
+    position : relative;
+    transform: translate3d(3px, -3px, 0);
+    box-shadow: 5px 5px 15px 0 rgba(0,0,0,0.25);
+}
+.country-name-flag{
+    display: flex;
+    vertical-align: bottom;
+    align-items: center;
+    flex-direction: column;
+}
+.country-name-flag img{
+    height: 35px;
+    margin-right: 10px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 15px 0 rgba(0,0,0,0.15);
+}
+.country-text{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 18px;
+    max-height: 70px;
+    margin: 0;
+    color: white;
+}
+.country-text p{
+    width: 50%;
+    vertical-align: center;
+}
+
+.country-text-time{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 18px;
+    max-height: 70px;
+    margin: 0;
+    color: white;
+}
+
+.country-text i{
+    vertical-align: center;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
